@@ -1,4 +1,4 @@
-__**Scope of this document:**__
+_**Scope of this document:**_
 
 This wiki page was created in order to help the developers to understand the connections between each process. Moreover it will tear down each process into small parts and components for a better understanding. 
 
@@ -11,8 +11,12 @@ _**Processes:**_
 * Main thread: Receives the data from the subthreads mentioned above and sends moving instructions to the engine.  
 * Engine: Receives the instructions from the main thread and moves the specific wheels and servo motors.  
 
+_**Significant decisions:**_
 
-
-
-
-
+* We will use python as programming language.
+* We will use OpenCV as image processing library.
+* We will use sensors based on infra-ray for measuring distance.
+* We will use Raspberry Pi3 Model B for collecting and processing all incoming data about the environment
+* We use Nucleo module as middle ware between Raspberry Pi3 Model B and the Sensors/electric motors.
+* We will use PID in order to regulate the output signal by averaging the input signals.
+* We will get the data from Nucleo to Raspberry Pi3 Model B via serial connection.
