@@ -22,9 +22,9 @@ The project will have four threads on which the decisions, analyses and movement
 * Communicator: to send the analyze's result to the main thread to draw the conclusion
 
 The main thread will have a function:
-*DataReceiver: to get the data what the sensors got and analyzed
-*AIDecider: based on what it gets from sensors decides what to do next
-*InstructionSender: sends the final conclusion to the engine to control the car
+* DataReceiver: to get the data what the sensors got and analyzed
+* AIDecider: based on what it gets from sensors decides what to do next
+* InstructionSender: sends the final conclusion to the engine to control the car
 
 The engine will have:
 * InstructionReceiver: executes the received instruction from main thread
