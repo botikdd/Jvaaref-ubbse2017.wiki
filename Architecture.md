@@ -14,7 +14,20 @@ _**Processes:**_
 
 _**Components:**_
 
-The project will have four threads on which the decisions, analyses and movements will be executed. In
+[Component Diagram](https://drive.google.com/file/d/11fjJlKtmWWKGfGJpwA5spypcrK3otAf7/view?usp=sharing)
+
+The project will have four threads on which the decisions, analyses and movements will be executed. The camera's and the distance sensor's thread will have a function:
+* DataCollection: to get the data from hardware (camera, proximity sensors)
+* DataAnalyzer: to analyze the data we got from the function above
+* Communicator: to send the analyze's result to the main thread to draw the conclusion
+
+The main thread will have a function:
+*DataReceiver: to get the data what the sensors got and analyzed
+*AIDecider: based on what it gets from sensors decides what to do next
+*InstructionSender: sends the final conclusion to the engine to control the car
+
+The engine will have:
+* InstructionReceiver: executes the received instruction from main thread
 
 _**Significant decisions:**_
 
@@ -26,6 +39,3 @@ _**Significant decisions:**_
 * We will use PID in order to regulate the output signal by averaging the input signals.
 * We will get the data from Nucleo to Raspberry Pi3 Model B via serial connection.
 * We will use Nucle as a kind of communication protocol. The Nucleo will transform the outgoing data from Raspberry Pi3 Model B to a format which is understandable for engines and servo motors, and vice versa (the incoming data from sensors into a format which is understandable for raspberry)
-
-
-[Component Diagram](https://drive.google.com/file/d/11fjJlKtmWWKGfGJpwA5spypcrK3otAf7/view?usp=sharing)
