@@ -20,6 +20,7 @@ _**Significant decisions:**_
 * We use Nucleo module as middle ware between Raspberry Pi3 Model B and the Sensors/electric motors.
 * We will use PID in order to regulate the output signal by averaging the input signals.
 * We will get the data from Nucleo to Raspberry Pi3 Model B via serial connection.
+* We will use Nucle as a kind of communication protocol. The Nucleo will transform the outgoing data from Raspberry Pi3 Model B to a format which is understandable for engines and servo motors, and vice versa (the incoming data from sensors into a format which is understandable for raspberry)
 
 
 [Component Diagram](https://drive.google.com/file/d/11fjJlKtmWWKGfGJpwA5spypcrK3otAf7/view?usp=sharing)
