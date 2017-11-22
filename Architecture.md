@@ -27,7 +27,8 @@ The main thread will have a function:
 * InstructionSender: sends the final conclusion to the engine to control the car
 
 The engine will have:
-* InstructionReceiver: executes the received instruction from main thread
+* InstructionReceiver: receives the instructions from the main thread and analyzes it them
+* PhysicalComponentInteractor: this will send signals to the car components in order to make the motors change position and make the car move in the right direction 
 
 _**Significant decisions:**_
 
