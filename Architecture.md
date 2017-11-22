@@ -4,6 +4,7 @@ This wiki page was created in order to help the developers to understand the con
 
 
 _**Processes:**_
+
 [Communication diagram](https://drive.google.com/file/d/1MJAI5cJIKHDMa5HzLjQrg5P9biuuH2aP/view)
 
 * Camera's thread: Collects information about the environment and after analyzing sends it to the main thread.
