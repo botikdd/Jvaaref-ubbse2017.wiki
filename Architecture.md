@@ -12,6 +12,10 @@ _**Processes:**_
 * Main thread: Receives the data from the subthreads mentioned above and sends moving instructions to the engine.  
 * Engine: Receives the instructions from the main thread and moves the specific wheels and servo motors.  
 
+_**Components:**_
+
+The project will have four threads on which the decisions, analyses and movements will be executed. In
+
 _**Significant decisions:**_
 
 * We will use python as programming language.
