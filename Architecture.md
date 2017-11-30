@@ -15,6 +15,8 @@ _**Processes:**_
 _**Components:**_
 
 [Component Diagram](https://drive.google.com/file/d/11fjJlKtmWWKGfGJpwA5spypcrK3otAf7/view?usp=sharing)
+[Componens as packages](https://drive.google.com/file/d/11N8yGqGzmckzlFJZYs97lN2Ror6vUCBe/view?usp=sharing)
+[Plain example for threading our components](https://drive.google.com/file/d/1BkvdtjxjnFMT4gATzfV1G9vRS3usQbdN/view?usp=sharing)
 
 The project will have four threads on which the decisions, analyses and movements will be executed. The camera's and the distance sensor's thread will have a function:
 * DataCollection: to get the data from hardware (camera, proximity sensors)
