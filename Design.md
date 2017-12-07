@@ -8,3 +8,5 @@ This document describes the domain analyses, the class-level structures and give
 * Sensors
 * Nucleo
 * Main
+### Domain model UML diagram
+[UML diagram](https://drive.google.com/open?id=1L1NqQa7K4fhR-hXuA7XjwK4ef93WTze8)
